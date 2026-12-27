@@ -3,10 +3,10 @@
 ## Call stack
 
 - **Root goal:** move the thesis code from Julia to Rust, fix its weak points and build on its strong ones
-  - **Active task:** step 1, relearn the thesis with the [refresher](https://claude.ai/artifact/NUFsqYdsCcTN2vVChyoZa8)
+  - **Active task:** step 2, build the four portfolios in Rust (choosing the optimizer first)
     - **Current tangent:** none
 
-Next: step 2, build the four portfolios in Rust. Step 3, redo the study fairly. Step 4, strengthen what survives.
+Done: step 1, relearn the thesis with the [refresher](https://claude.ai/artifact/NUFsqYdsCcTN2vVChyoZa8). Next: step 3, redo the study fairly. Step 4, strengthen what survives.
 
 ## Decision log
 
@@ -25,6 +25,8 @@ Next: step 2, build the four portfolios in Rust. Step 3, redo the study fairly. 
 - `HeaderFile.jl` loads `implied_moments.jl` and `CPT_Optimization.jl`, which were deleted in 251b7fb.
 - Replacing Knitro for portfolios with short selling is untested.
 - High stress levels are unstable. With 10,000 simulated months, changing only the random seed moved about 29% of the portfolio at gamma = 5, 5% at gamma = 1 and 3% at gamma = 0.14 (average of 20 portfolios, 5 seeds each, resampled historical days, no short selling).
+- When stocks are comonotone the gap is 0 for every choice of weights, so at alpha = 1 the optimizer has nothing to choose between.
+- The concentration index only looks at weights. It does not show whether risk is spread.
 
 ## Ideas to test in step 4
 
