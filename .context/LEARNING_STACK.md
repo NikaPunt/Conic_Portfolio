@@ -24,3 +24,7 @@ Next: step 2, build the four portfolios in Rust. Step 3, redo the study fairly. 
 - The study has no equal-split baseline, trading costs or error ranges.
 - `HeaderFile.jl` loads `implied_moments.jl` and `CPT_Optimization.jl`, which were deleted in 251b7fb.
 - Replacing Knitro for portfolios with short selling is untested.
+
+## Ideas to test in step 4
+
+- Keep average returns in and use alpha below 1. An extra return c on a stock with weight w then adds (1 - alpha) * w * c to the score, so expected return counts. At alpha = 1 it cancels exactly. Risk: average returns are hard to estimate from past prices.
