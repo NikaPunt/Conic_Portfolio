@@ -21,3 +21,6 @@ scripts/rand.jl
 scripts/simulationStudy_tobemerged.jl
 scripts/test_toolong.jl
 scripts/testDifferentConics.jl
+
+#Rust build output
+conic/target/

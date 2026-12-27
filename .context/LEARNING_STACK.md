@@ -14,6 +14,7 @@ Done: step 1, relearn the thesis with the [refresher](https://claude.ai/artifact
 | --- | --- | --- |
 | 2026-12-26 | Move from Julia to Rust | Fewer ready-made statistics tools, so some parts must be written by hand |
 | 2026-12-27 | Keep Rust after weighing Python, because learning Rust is a goal | Slower to build than Python, with fewer ready-made libraries |
+| 2026-12-27 | Nika writes the maths in Rust from exercises with tests; Claude writes the plumbing | Slower, but teaches the most Rust |
 | 2026-12-26 | Drop Knitro for free solvers | Tested without short selling only |
 | 2026-12-26 | Relearn the theory before porting | Slower start |
 
