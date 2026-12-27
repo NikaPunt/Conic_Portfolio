@@ -3,7 +3,7 @@
 ## Call stack
 
 - **Root goal:** move the thesis code from Julia to Rust, fix its weak points and build on its strong ones
-  - **Active task:** step 2, build the four portfolios in Rust (choosing the optimizer first)
+  - **Active task:** step 2, build the four portfolios in Rust (distortion weights and bid first, optimizer choice still open)
     - **Current tangent:** none
 
 Done: step 1, relearn the thesis with the [refresher](https://claude.ai/artifact/NUFsqYdsCcTN2vVChyoZa8). Next: step 3, redo the study fairly. Step 4, strengthen what survives.
@@ -13,6 +13,7 @@ Done: step 1, relearn the thesis with the [refresher](https://claude.ai/artifact
 | Date | Decision | Tradeoff |
 | --- | --- | --- |
 | 2026-12-26 | Move from Julia to Rust | Fewer ready-made statistics tools, so some parts must be written by hand |
+| 2026-12-27 | Keep Rust after weighing Python, because learning Rust is a goal | Slower to build than Python, with fewer ready-made libraries |
 | 2026-12-26 | Drop Knitro for free solvers | Tested without short selling only |
 | 2026-12-26 | Relearn the theory before porting | Slower start |
 
