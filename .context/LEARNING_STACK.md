@@ -1,0 +1,26 @@
+# Learning stack
+
+## Call stack
+
+- **Root goal:** move the thesis code from Julia to Rust, fix its weak points and build on its strong ones
+  - **Active task:** step 1, relearn the thesis with the [refresher](https://claude.ai/artifact/NUFsqYdsCcTN2vVChyoZa8)
+    - **Current tangent:** none
+
+Next: step 2, build the four portfolios in Rust. Step 3, redo the study fairly. Step 4, strengthen what survives.
+
+## Decision log
+
+| Date | Decision | Tradeoff |
+| --- | --- | --- |
+| 2026-12-26 | Move from Julia to Rust | Fewer ready-made statistics tools, so some parts must be written by hand |
+| 2026-12-26 | Drop Knitro for free solvers | Tested without short selling only |
+| 2026-12-26 | Relearn the theory before porting | Slower start |
+
+## Risk and assumption ledger
+
+- The conic "reward" is computed after average returns are removed, so it is not expected return.
+- `simulationStudy.jl` uses the day after the portfolio date for both choosing weights and scoring final values.
+- `data/StudyStocks` only covers companies with prices for all of 2007-2021 (survivorship bias).
+- The study has no equal-split baseline, trading costs or error ranges.
+- `HeaderFile.jl` loads `implied_moments.jl` and `CPT_Optimization.jl`, which were deleted in 251b7fb.
+- Replacing Knitro for portfolios with short selling is untested.
